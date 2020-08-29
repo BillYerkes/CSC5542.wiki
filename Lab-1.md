@@ -51,6 +51,11 @@
 ![](https://github.com/BillYerkes/CSC5542/blob/master/Lab1/Images/CoLab11.JPG)
 
 
+### Video
+
+[Video](https://youtu.be/tiCszPP_1-s)
+
+
 
 
 
