@@ -10,45 +10,32 @@
 
 ![](https://github.com/BillYerkes/CSC5542/blob/master/Lab2/Images/CoLab01.JPG)
 
-### Column information of data.
+### Loading Data file from Google Drive.
 
-![](https://github.com/BillYerkes/CSC5542/blob/master/Lab1/Images/CoLab02.JPG)
+![](https://github.com/BillYerkes/CSC5542/blob/master/Lab2/Images/CoLab02.JPG)
 
-### Diagnosis distribution of the data.
+### Initial Processing
+## Read the Data and split into words.
+## Map the words by the letter they start with.
+## Reduce the data, grouping by the letter the words start with.
 
-![](https://github.com/BillYerkes/CSC5542/blob/master/Lab1/Images/CoLab03.JPG)
+![](https://github.com/BillYerkes/CSC5542/blob/master/Lab2/Images/CoLab04.JPG)
 
-### Relationship between the perimeter of the cancer and the symmetry of the cancer.
+### Generating Output for the Lab.
+## Determine punctuation to remove
+## Iterate over the Reduced data
 
-![](https://github.com/BillYerkes/CSC5542/blob/master/Lab1/Images/CoLab04.JPG)
+![](https://github.com/BillYerkes/CSC5542/blob/master/Lab2/Images/CoLab05.JPG)
 
-### Relationship between the area of the cancer and the symmetry of the cancer.
+## Massage the words for the output so they are formatted correctly
+## removing punctuation
+## separating words with commas and no comma at the end
 
-![](https://github.com/BillYerkes/CSC5542/blob/master/Lab1/Images/CoLab05.JPG)
+![](https://github.com/BillYerkes/CSC5542/blob/master/Lab2/Images/CoLab06.JPG)
 
-### Symmetry distribution of Benign and Malignant Cancers.
+### Echo out to CoLab screen
 
-![](https://github.com/BillYerkes/CSC5542/blob/master/Lab1/Images/CoLab06.JPG)
-
-### Relationship between the perimeter and area of the cancer.
-
-![](https://github.com/BillYerkes/CSC5542/blob/master/Lab1/Images/CoLab07.JPG)
-
-### Relationship between perimeter and the number of concave points.
-
-![](https://github.com/BillYerkes/CSC5542/blob/master/Lab1/Images/CoLab08.JPG)
-
-### Distribution of the area for Malignant and Benign cancers.
-
-![](https://github.com/BillYerkes/CSC5542/blob/master/Lab1/Images/CoLab09.JPG)
-
-### Distribution of the symmetry for Malignant and Benign cancers.
-
-![](https://github.com/BillYerkes/CSC5542/blob/master/Lab1/Images/CoLab10.JPG)
-
-### Distribution of the concave points for Malignant and Benign cancers.
-
-![](https://github.com/BillYerkes/CSC5542/blob/master/Lab1/Images/CoLab11.JPG)
+![](https://github.com/BillYerkes/CSC5542/blob/master/Lab2/Images/CoLab07.JPG)
 
 
 ### Video
