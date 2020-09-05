@@ -8,7 +8,7 @@
 
 ### Configuring CoLab Environment for Spark.
 
-![](https://github.com/BillYerkes/CSC5542/blob/master/Lab1/Images/CoLab01.JPG)
+![](https://github.com/BillYerkes/CSC5542/blob/master/Lab2/Images/CoLab01.JPG)
 
 ### Column information of data.
 
