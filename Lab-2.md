@@ -15,21 +15,21 @@
 ![](https://github.com/BillYerkes/CSC5542/blob/master/Lab2/Images/CoLab02.JPG)
 
 ### Initial Processing
-## Read the Data and split into words.
-## Map the words by the letter they start with.
-## Reduce the data, grouping by the letter the words start with.
+#### Read the Data and split into words.
+#### Map the words by the letter they start with.
+#### Reduce the data, grouping by the letter the words start with.
 
 ![](https://github.com/BillYerkes/CSC5542/blob/master/Lab2/Images/CoLab04.JPG)
 
 ### Generating Output for the Lab.
-## Determine punctuation to remove
-## Iterate over the Reduced data
+#### Determine punctuation to remove
+#### Iterate over the Reduced data
 
 ![](https://github.com/BillYerkes/CSC5542/blob/master/Lab2/Images/CoLab05.JPG)
 
-## Massage the words for the output so they are formatted correctly
-## removing punctuation
-## separating words with commas and no comma at the end
+#### Massage the words for the output so they are formatted correctly
+#### removing punctuation
+#### separating words with commas and no comma at the end
 
 ![](https://github.com/BillYerkes/CSC5542/blob/master/Lab2/Images/CoLab06.JPG)
 
