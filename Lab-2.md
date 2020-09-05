@@ -40,7 +40,7 @@
 
 ### Video
 
-[Video](https://youtu.be/tiCszPP_1-s)
+[Video](https://www.youtube.com/watch?v=JnCq1kfonGk)
 
 
 
