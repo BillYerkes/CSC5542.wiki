@@ -10,21 +10,27 @@
 
 ![](https://github.com/BillYerkes/CSC5542/blob/master/Lab3/Images/CoLab01.JPG)
 
-### Read the CSV file with the Data from the Cloud
-### Reduce the size of the Dataframe, because of the issue with running out of RAM.
+### Init DataFrame
+#### Read the CSV file with the Data from the Cloud
+#### Reduce the size of the Dataframe, because of the issue with running out of RAM.
+### DataFrame Properties
+#### Display portions of the DataFrame for visual insepection of the Data
+#### Formally, given  sample of tweets and labels, where label ‘1’ denotes the tweet is racist/sexist and label ‘0’ denotes the tweet is not racist/sexist.
+#### id : The id associated with the tweets in the given dataset.
+#### tweets : The tweets collected from various sources and having either positive or negative sentiments associated with it.
+#### label : A tweet with label ‘0’ is of positive sentiment while a tweet with label ‘1’ is of negative sentiment 
 
 ![](https://github.com/BillYerkes/CSC5542/blob/master/Lab3/Images/CoLab02.JPG)
 
-### Initial Processing
-#### Read the Data and split into words.
-#### Map the words by the letter they start with.
-#### Reduce the data, grouping by the letter the words start with.
+### Clean the data:
+#### We are going to remove Stop words
+#### We are going to remove "words" which are not alphabetic
+#### We are going to remove "word" which are not in the english language
+#### We are boing Lemmatize the "words" to their root.
 
 ![](https://github.com/BillYerkes/CSC5542/blob/master/Lab3/Images/CoLab04.JPG)
 
-### Generating Output for the Lab.
-#### Determine punctuation to remove
-#### Iterate over the Reduced data
+### Looping through the Data and cleaning it
 
 ![](https://github.com/BillYerkes/CSC5542/blob/master/Lab3/Images/CoLab05.JPG)
 
