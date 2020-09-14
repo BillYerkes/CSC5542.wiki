@@ -34,9 +34,7 @@
 
 ![](https://github.com/BillYerkes/CSC5542/blob/master/Lab3/Images/CoLab04.JPG)
 
-#### Massage the words for the output so they are formatted correctly
-#### removing punctuation
-#### separating words with commas and no comma at the end
+#### Show the distribution of the 10 most common words
 
 ![](https://github.com/BillYerkes/CSC5542/blob/master/Lab3/Images/CoLab05.JPG)
 
