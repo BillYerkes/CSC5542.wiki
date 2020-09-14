@@ -34,21 +34,23 @@
 
 ![](https://github.com/BillYerkes/CSC5542/blob/master/Lab3/Images/CoLab04.JPG)
 
-#### Show the distribution of the 10 most common words
+### Show the distribution of the 10 most common words
 
 ![](https://github.com/BillYerkes/CSC5542/blob/master/Lab3/Images/CoLab05.JPG)
 
-### Echo out to CoLab screen
+### Make a Word Cloud
 
 ![](https://github.com/BillYerkes/CSC5542/blob/master/Lab3/Images/CoLab06.JPG)
 
-### Echo out to CoLab screen
+### Word Cloud
 
 ![](https://github.com/BillYerkes/CSC5542/blob/master/Lab3/Images/CoLab07.JPG)
-### Echo out to CoLab screen
+
+### Make a Bag of Words
 
 ![](https://github.com/BillYerkes/CSC5542/blob/master/Lab3/Images/CoLab08.JPG)
-### Echo out to CoLab screen
+
+### Run the Test on the Data
 
 ![](https://github.com/BillYerkes/CSC5542/blob/master/Lab3/Images/CoLab09.JPG)
 
