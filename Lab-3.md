@@ -28,21 +28,31 @@
 #### We are going to remove "word" which are not in the english language
 #### We are boing Lemmatize the "words" to their root.
 
-![](https://github.com/BillYerkes/CSC5542/blob/master/Lab3/Images/CoLab04.JPG)
+![](https://github.com/BillYerkes/CSC5542/blob/master/Lab3/Images/CoLab03.JPG)
 
 ### Looping through the Data and cleaning it
 
-![](https://github.com/BillYerkes/CSC5542/blob/master/Lab3/Images/CoLab05.JPG)
+![](https://github.com/BillYerkes/CSC5542/blob/master/Lab3/Images/CoLab04.JPG)
 
 #### Massage the words for the output so they are formatted correctly
 #### removing punctuation
 #### separating words with commas and no comma at the end
+
+![](https://github.com/BillYerkes/CSC5542/blob/master/Lab3/Images/CoLab05.JPG)
+
+### Echo out to CoLab screen
 
 ![](https://github.com/BillYerkes/CSC5542/blob/master/Lab3/Images/CoLab06.JPG)
 
 ### Echo out to CoLab screen
 
 ![](https://github.com/BillYerkes/CSC5542/blob/master/Lab3/Images/CoLab07.JPG)
+### Echo out to CoLab screen
+
+![](https://github.com/BillYerkes/CSC5542/blob/master/Lab3/Images/CoLab08.JPG)
+### Echo out to CoLab screen
+
+![](https://github.com/BillYerkes/CSC5542/blob/master/Lab3/Images/CoLab09.JPG)
 
 
 ### Video
