@@ -4,34 +4,34 @@
 ## 5th October 2020
 
 ### Image of GitHub repository
-![](https://github.com/BillYerkes/CSC5542/blob/master/Lab5/Images/GitHub.JPG)
+![](https://github.com/BillYerkes/CSC5542/blob/master/Lab6/Images/GitHub.JPG)
 
 ### Initialize and Install Libraries
 
-![](https://github.com/BillYerkes/CSC5542/blob/master/Lab5/Images/CoLab01.JPG)
+![](https://github.com/BillYerkes/CSC5542/blob/master/Lab6/Images/CoLab01.JPG)
 
 
 ### Batch and Buffer Size
 
-![](https://github.com/BillYerkes/CSC5542/blob/master/Lab5/Images/CoLab02.JPG)
+![](https://github.com/BillYerkes/CSC5542/blob/master/Lab6/Images/CoLab02.JPG)
 
 ### Model Parameters
 
-![](https://github.com/BillYerkes/CSC5542/blob/master/Lab5/Images/CoLab03.JPG)
+![](https://github.com/BillYerkes/CSC5542/blob/master/Lab6/Images/CoLab03.JPG)
 
 ### Display Model
 
-![](https://github.com/BillYerkes/CSC5542/blob/master/Lab5/Images/CoLab04.JPG)
+![](https://github.com/BillYerkes/CSC5542/blob/master/Lab6/Images/CoLab04.JPG)
 
 ### Process Model
 
-![](https://github.com/BillYerkes/CSC5542/blob/master/Lab5/Images/CoLab05.JPG)
+![](https://github.com/BillYerkes/CSC5542/blob/master/Lab6/Images/CoLab05.JPG)
 
 ### View Results
 
-![](https://github.com/BillYerkes/CSC5542/blob/master/Lab5/Images/CoLab06.JPG)
+![](https://github.com/BillYerkes/CSC5542/blob/master/Lab6/Images/CoLab06.JPG)
 
-![](https://github.com/BillYerkes/CSC5542/blob/master/Lab5/Images/CoLab07.JPG)
+![](https://github.com/BillYerkes/CSC5542/blob/master/Lab6/Images/CoLab07.JPG)
 
 ### Video
 
